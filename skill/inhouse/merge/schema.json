@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["summary", "effect", "importance", "fork_checks", "evidence"],
+  "properties": {
+    "summary": { "type": "string" },
+    "effect": { "type": "string" },
+    "importance": { "type": "string", "enum": ["high", "medium", "low"] },
+    "fork_checks": { "type": "array", "items": { "type": "string" } },
+    "evidence": { "type": "string" }
+  }
+}

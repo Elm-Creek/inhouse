@@ -1,0 +1,20 @@
+{
+  "endpoints": {
+    "my-server": {
+      "url": "http://my-server:11434",
+      "models": {
+        "qwen4:latest": {
+          "purpose": "bulk summaries, triage and fixtures; not for code that ships unreviewed",
+          "contextTokens": 65536,
+          "maxOutputTokens": 6000,
+          "reasoningEffort": "none"
+        }
+      }
+    }
+  },
+  "defaultModel": "my-server/qwen4:latest",
+  "allow": [],
+  "block": [],
+  "concurrency": 1,
+  "timeoutSeconds": 600
+}

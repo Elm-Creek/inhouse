@@ -1,0 +1,10 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["changes", "lines", "problem"],
+  "properties": {
+    "changes": { "type": "array", "items": { "type": "string" } },
+    "lines": { "type": "array", "items": { "type": "string" } },
+    "problem": { "type": "string" }
+  }
+}
