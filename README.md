@@ -1,6 +1,7 @@
 # Inhouse
 
-Hand bulk steps of a coding agent's work to a model on your own machine. One
+Hand bulk steps of a coding agent's work to a local model, running on the
+computer you're working on or on another machine on your Tailscale network. One
 command runs one prompt over many files and writes one result each. It comes
 with a skill that teaches Claude Code, Codex and opencode when to use it and how
 to check the results.

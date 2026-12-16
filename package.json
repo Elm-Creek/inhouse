@@ -2,7 +2,7 @@
   "name": "inhouse",
   "version": "0.1.0",
   "private": true,
-  "description": "Hand bulk steps of a coding agent's work to a model on your own machine",
+  "description": "Hand bulk steps of a coding agent's work to a local model, on your computer or your Tailscale network",
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
